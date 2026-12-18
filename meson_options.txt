@@ -22,6 +22,9 @@ option('systemd',
 option('systemd-system-service',
        type : 'boolean', value : false,
        description: 'Install systemd system service file')
+option('systemd-system-device-activation',
+       type : 'boolean', value : false,
+       description: 'Start the system service together with an early started PipeWire, without waiting for basic.target')
 option('systemd-user-service',
        type : 'boolean', value : true,
        description: 'Install systemd user service file')
